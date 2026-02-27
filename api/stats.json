@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "data": {
+    "all": 129,
+    "passed": 108,
+    "failed": 19,
+    "running": 0,
+    "pending": 0,
+    "skipped": 0,
+    "unknown": 2,
+    "overridden": 0,
+    "in_store": 108,
+    "historical": 123,
+    "success_rate": 66.66666666666666
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "data": {
+    "description": "sus ui — nix build dashboard",
+    "url": "git+file:///home/gguy/Source/susui?ref=refs/heads/main&rev=9b5c6d98db71e066f92654349b9069cad6aadd66",
+    "resolved_url": "git+file:///home/gguy/Source/susui",
+    "revision": "9b5c6d98db71e066f92654349b9069cad6aadd66",
+    "inputs": [
+      {
+        "name": "flake-parts",
+        "type": "github",
+        "url": "github:hercules-ci/flake-parts",
+        "locked_rev": "57928607ea566b5db3ad13af0e57e921e6b12381",
+        "last_modified": "2026-02-02 01:39:43 UTC"
+      },
+      {
+        "name": "nixpkgs",
+        "type": "github",
+        "url": "github:NixOS/nixpkgs",
+        "locked_rev": "0182a361324364ae3f436a63005877674cf45efb",
+        "locked_ref": "nixos-unstable",
+        "last_modified": "2026-02-17 23:04:30 UTC"
+      },
+      {
+        "name": "nixpkgs-lib",
+        "type": "github",
+        "url": "github:nix-community/nixpkgs.lib",
+        "locked_rev": "72716169fe93074c333e8d0173151350670b824c",
+        "last_modified": "2026-02-01 01:34:38 UTC"
+      },
+      {
+        "name": "rust-overlay",
+        "type": "github",
+        "url": "github:oxalica/rust-overlay",
+        "locked_rev": "a1d4cc1f264c45d3745af0d2ca5e59d460e58777",
+        "last_modified": "2026-02-19 03:08:40 UTC"
+      }
+    ]
+  }
+}
